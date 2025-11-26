@@ -1,0 +1,6 @@
+m1 = bytes.fromhex(input().strip())
+m2 = bytes.fromhex(input().strip())
+m3 = bytes.fromhex(input().strip())
+
+clear = bytes(a ^ b ^ c for a, b, c in zip(m1, m2, m3))
+print(clear.decode())
